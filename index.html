@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Telegram Clone</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="sidebar">
+        <header class="sidebar-header">
+          <h1>Telegram</h1>
+          <input id="searchInput" type="search" placeholder="Qidirish" />
+        </header>
+        <ul id="chatList" class="chat-list"></ul>
+      </aside>
+
+      <section class="chat-panel">
+        <header class="chat-header">
+          <div>
+            <h2 id="chatTitle">Suhbatni tanlang</h2>
+            <p id="chatStatus">Onlayn</p>
+          </div>
+        </header>
+
+        <div id="messages" class="messages"></div>
+
+        <form id="messageForm" class="composer">
+          <input
+            id="messageInput"
+            type="text"
+            placeholder="Xabar yozing..."
+            autocomplete="off"
+            required
+          />
+          <button type="submit">Yuborish</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
